@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Dataset
+data/
+
+# Python cache
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models
+models/
+
+# Optional: large model formats
+*.keras
+*.h5
